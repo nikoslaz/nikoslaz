@@ -1,17 +1,23 @@
 # Hi, I'm Nikos 👋
 
 Computer Science graduate (University of Crete, 2025) working on **C++ and high-performance computing**:
-parallel solvers, mesh generation and MPI process mapping. My thesis was on topology-aware MPI job mapping.
+parallel solvers, mesh generation and MPI process mapping.
 
 **Open to** HPC, scientific computing and C++ roles: contract or full-time, remote or relocation.
 
-**Tools:** C++17/20 · MPI · OpenMP · CUDA · CMake · GoogleTest · GitHub Actions CI · ParaView · Python
+**Tools:** C++17/20 · MPI · OpenMP · CUDA · oneTBB · pthreads · CMake · GoogleTest · GitHub Actions CI · ThreadSanitizer · Slurm · ParaView · Python
 **Languages:** Greek (native) · English (C1)
 
 <p>
   <img src="https://raw.githubusercontent.com/nikoslaz/mesh-kit/main/docs/images/plate_screenshot.png" height="200" alt="MeshKit: quality triangle mesh of a plate with a hole, coloured by minimum angle">
   <img src="https://raw.githubusercontent.com/nikoslaz/heat-equation-mpi/main/docs/images/heat.gif" height="200" alt="Heat spreading across a square plate">
 </p>
+
+## Thesis
+- **[Optimizing Traffic Locality using Hilbert Curve Mapping](https://github.com/nikoslaz/hilbert-curve-mapping)**: B.Sc. thesis,
+  University of Crete (2025), graded **9.5/10**, supervised by Polyvios Pratikakis and Fabien Chaix.
+  A C++ tool that models 2D/3D torus networks and remaps ranks along a Hilbert curve, evaluated on NAS CG/SP, HPCG, HPL and miniAero traffic.
+  It cuts traffic-weighted distance by **up to 44.6%** for CG-like patterns on a 2×8×16 torus, and shows where it fails: SP-like patterns get worse because they rely on the torus wrap-around links.
 
 ## Projects
 
@@ -30,13 +36,14 @@ parallel solvers, mesh generation and MPI process mapping. My thesis was on topo
   it reaches **~107 GB/s, close to the M4's 120 GB/s memory bandwidth**.
 
 ### HPC tooling
-- **[topomap](https://github.com/nikoslaz/topomap)**: Topology-aware MPI rank mapping, my thesis topic.
+- **[topomap](https://github.com/nikoslaz/topomap)**: MPI rank-mapping optimiser, a follow-up to my thesis.
   Greedy, swap and random-restart strategies cut communication cost by **27%** on a stencil benchmark.
   An O(n) delta cost makes the swap search **31× faster** at 256 ranks.
 
 ### Other
 - **[huffman-compressor](https://github.com/nikoslaz/huffman-compressor)**: Multithreaded Huffman file compressor in C++17,
   about **800 MB/s** on 8 threads, with output that is byte-identical for any thread count.
-- **[A_language_compiler](https://github.com/nikoslaz/A_language_compiler)**: A compiler written in C (university project).
+- **[A_language_compiler](https://github.com/nikoslaz/A_language_compiler)**: Compiler and virtual machine for the Alpha language, in C (Languages & Compilers, 10/10).
+- **[barnes-hut](https://github.com/nikoslaz/barnes-hut)**: 2D Barnes-Hut N-body simulation, written twice: C++ with oneTBB and Java Fork/Join.
 
 📫 [LinkedIn](https://www.linkedin.com/in/nikoslaz/)
