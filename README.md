@@ -12,7 +12,7 @@ parallel solvers, mesh generation and MPI process mapping.
 
 ---
 
-## 🎓 Thesis: [Optimizing Traffic Locality using Hilbert Curve Mapping](https://github.com/nikoslaz/hilbert-curve-mapping)
+## 🎓 Thesis: [Optimizing Traffic Locality using Hilbert Curve Mapping](https://github.com/nikoslaz/Hilbert_Curve_Mapping)
 
 B.Sc. thesis, University of Crete (2025), graded **9.5/10**, supervised by Polyvios Pratikakis and Fabien Chaix.
 
@@ -42,7 +42,7 @@ on meshes of 1.35M tets, and 3D smoothing is parallelised with graph colouring.
 
 ## ⚡ Parallel solvers
 
-### [heat-equation-mpi](https://github.com/nikoslaz/heat-equation-mpi) · C++17, MPI, CUDA
+### [heat-equation-mpi](https://github.com/nikoslaz/heat-equation-mpi-cuda) · C++17, MPI, CUDA
 
 2D heat equation in three versions: MPI, CUDA and MPI + CUDA. Overlapped halo exchange, shared-memory and
 temporal-blocking kernels, and CUDA streams. On a Tesla T4 it runs **32.9× faster than one CPU process**.
@@ -78,8 +78,8 @@ for any thread count.
 
 ### [A_language_compiler](https://github.com/nikoslaz/A_language_compiler) · C
 
-Compiler and virtual machine for the Alpha language (Languages & Compilers, 10/10).
+Team university project: compiler and virtual machine for the Alpha language (Languages & Compilers, 10/10).
 
-### [barnes-hut](https://github.com/nikoslaz/barnes-hut) · C++ oneTBB, Java
+### [barnes-hut](https://github.com/nikoslaz/barnes-hut-tbb-forkjoin) · C++ oneTBB, Java
 
 2D Barnes-Hut N-body simulation, written twice: C++ with oneTBB and Java Fork/Join.
