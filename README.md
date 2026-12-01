@@ -22,7 +22,7 @@ and shows where it fails: SP-like patterns get worse because they rely on the to
 
 | Hilbert path on a 2×8×16 torus | Hilbert path through the grid | Change in weighted distance per benchmark |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/nikoslaz/hilbert-curve-mapping/main/docs/images/hilbert_torus_2x8x16.png" width="260" alt="Hilbert curve path mapped onto a 2x8x16 torus network"> | <img src="https://raw.githubusercontent.com/nikoslaz/hilbert-curve-mapping/main/docs/images/hilbert_path_2x8x16.png" width="260" alt="Hilbert curve path through a 2x8x16 grid, coloured by order along the curve"> | <img src="https://raw.githubusercontent.com/nikoslaz/hilbert-curve-mapping/main/docs/images/change_total_distance.png" width="320" alt="Percentage change in traffic-weighted distance after Hilbert mapping, per benchmark"> |
+| <img src="hilbert_torus_2x8x16.png" width="260" alt="Hilbert curve path mapped onto a 2x8x16 torus network"> | <img src="hilbert_path_2x8x16.png" width="260" alt="Hilbert curve path through a 2x8x16 grid, coloured by order along the curve"> | <img src="change_total_distance.png" width="320" alt="Percentage change in traffic-weighted distance after Hilbert mapping, per benchmark"> |
 
 ---
 
